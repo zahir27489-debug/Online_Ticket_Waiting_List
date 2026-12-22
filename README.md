@@ -1,55 +1,70 @@
+
 # Online Ticket Waiting List
 
-A beginner-friendly C++ / Qt 6 desktop project for a university Data Structures and Algorithms course.
+A desktop based ticket booking and waiting list management application developed using C++ and Qt6.
+
+## About the Project
+
+This project was developed as part of my Software Engineering studies at International Islamic University Islamabad (IIUI), focusing on Data Structures and Algorithms.
 
 ## Features
-- Dashboard with customer, booked, waiting, and available ticket counts
-- Add customers and assign tickets while capacity remains
-- FIFO waiting list (first customer to join is promoted first)
-- Cancel a booked ticket and automatically promote the next waiting customer
-- Remove a waiting request
-- Search customers by name, phone, or event
-- Change ticket capacity
-- SQLite database stored locally as `ticketflow.db` beside the application
 
-## Requirements
-- Windows 10 or 11
-- Qt 6 with the **Widgets** and **SQL** modules
-- CMake 3.21 or newer
-- A C++17 compiler supported by your Qt installation (for example MinGW 64-bit or MSVC)
+* Ticket booking management
+* Member registration
+* Member search by ID or name
+* Ticket cancellation
+* Waiting list management
+* Automatic waiting list updates
+* Booking summary
 
-## Build with Qt Creator
-1. Install Qt 6 using the Qt Online Installer. Select a Desktop kit, Qt Widgets, Qt SQL, and CMake.
-2. Extract this folder.
-3. Open `CMakeLists.txt` in Qt Creator.
-4. Select a Desktop kit and configure the project.
-5. Press the green Run button.
+## Technologies Used
 
-## Build from a terminal
-Open the Qt command prompt for your installed compiler and run:
+* C++
+* Qt6
+* CMake
+* Data Structures and Algorithms
+
+## Screenshots
+
+Project screenshots are available in this repository.
+
+## Installation Requirements
+
+* C++ compiler
+* Qt6
+* CMake
+* Qt Creator
+
+## Build Instructions
+
+Clone the repository:
+
+```bash
+git clone https://github.com/zahir27489-debug/Online_Ticket_Waiting_List.git
+```
+
+Configure the project:
 
 ```bash
 cmake -S . -B build
-cmake --build build --config Release
 ```
 
-Run the generated `SUDAIS` executable from its build folder. If Qt runtime libraries are missing on another Windows computer, use Qt's `windeployqt` tool on the executable to collect the required Qt DLLs and platform plugins.
+Build:
 
-## DSA concepts demonstrated
-- **Queue / FIFO:** waiting customers are selected in ascending join order (`id`).
-- **Searching:** customer search uses SQL `LIKE` matching across name, phone, and event.
-- **Basic record management:** add, find, and remove customer records.
+```bash
+cmake --build build
+```
 
-The SQLite database is created automatically on first launch. Keep the database file if you want to preserve your records. This is a local desktop demonstration project, not a live internet-connected booking service.
+Note: Qt6 must be installed and configured for your compiler.
 
+## Developer
 
-## Design update
-The interface uses a colorful purple and violet theme with SUDAIS branding. The original SQLite storage, FIFO queue handling, booking, cancellation, search, and capacity settings are retained.
+Sudais Khan
 
+BS Software Engineering Student
 
-## Application title
-The application window and project target are named **Online Ticket Waiting List**. SUDAIS appears as the creator branding inside the interface.
+International Islamic University Islamabad (IIUI)
 
+## GitHub
 
-Application name: Online Ticket Waiting List
-Creator: Sudais Khan
+https://github.com/zahir27489-debug/Online_Ticket_Waiting_List
